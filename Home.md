@@ -6,3 +6,7 @@
 
 file **desktop_info.py** modified (added ukui and lxde desktops).
 
+Added desktop screenshots for ukui and lxde in ***cnchi/data/images/desktops***
+
+
+
