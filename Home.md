@@ -1,3 +1,3 @@
 # new cnchi code
 
-os-release: postinstall copy to /usr/lib (direct access in /etc)
+**os-release** file: postinstall copy to /usr/lib (direct access in /etc)
