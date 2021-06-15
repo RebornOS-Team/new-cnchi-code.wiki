@@ -4,5 +4,5 @@
 
 **arch-release** file: copied from ***/usr/share/cnchi*** to ***/etc***
 
-file **desktop_info.py** modified (added ukui and lxkde desktops).
+file **desktop_info.py** modified (added ukui and lxde desktops).
 
